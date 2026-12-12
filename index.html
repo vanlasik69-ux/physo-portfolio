@@ -6,16 +6,38 @@
 <meta name="description" content="Physo: портфоліо-кейс Telegram Mini App з інвентарем і панеллю керування.">
 <title>Physo • Telegram Mini App</title>
 <style>
-:root{color-scheme:dark;--bg:#13131a;--panel:#1d1d27;--border:#353544;--text:#f5f4fa;--muted:#bab8c9;--accent:#ffd46a}*{box-sizing:border-box}
-html{scroll-behavior:smooth}body{margin:0;font:1rem/1.6 system-ui,sans-serif;background:var(--bg);color:var(--text)}a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
-.wrap{width:min(66rem,calc(100% - 2rem));margin:auto}header{border-bottom:1px solid var(--border)}nav{min-height:4rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem}nav a{text-decoration:none}nav>a{font-weight:800;color:var(--text)}nav div{display:flex;gap:1rem}
-.hero{padding:clamp(3rem,7vw,7rem) 0 3rem;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(16rem,.75fr);align-items:center;gap:clamp(2rem,6vw,6rem)}.eyebrow{margin:0;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(4.2rem,12vw,9rem);line-height:.95;letter-spacing:-.085em;margin:.8rem 0 1.25rem}
-.lead{font-size:clamp(1.15rem,3vw,1.55rem);line-height:1.45;max-width:32rem}
-.meta{margin-top:1.7rem;display:flex;flex-wrap:wrap;gap:.5rem}.meta span{padding:.35rem .75rem;border:1px solid var(--border);border-radius:999px;color:var(--muted)}
-figure{margin:0;border:1px solid var(--border);border-radius:1.5rem;overflow:hidden;background:var(--panel)}figure img{display:block;width:100%;height:auto}figcaption{padding:.65rem 1rem;color:var(--muted);font-size:.9rem}
-section{padding:3rem 0;border-top:1px solid var(--border)}h2{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.15;margin-bottom:1.25rem;letter-spacing:-.035em}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.card{border:1px solid var(--border);background:var(--panel);border-radius:1rem;padding:1.15rem}.card p,.body-copy{color:var(--muted);margin-top:.45rem}.body-copy{max-width:40rem}.action{display:inline-block;margin-top:1.3rem;background:var(--accent);color:#292013;padding:.65rem 1rem;border-radius:.65rem;text-decoration:none;font-weight:750}footer{color:var(--muted);border-top:1px solid var(--border);padding:1.5rem 0}
-@media(max-width:42rem){.hero,.cards{grid-template-columns:1fr}.hero figure{max-width:20rem}section{padding:2rem 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{color-scheme:light;--bg:#f3f4f6;--panel:#fff;--text:#191b20;--muted:#555b65;--accent:#244c88}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:1rem/1.6 system-ui,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(64rem,calc(100% - 2.5rem));margin:auto}
+nav{min-height:4.5rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+nav a{text-decoration:none;color:var(--text)}
+nav a:hover{text-decoration:underline;text-underline-offset:.25rem}
+nav>a{font-weight:750}nav div{display:flex;gap:clamp(.65rem,3vw,1.5rem);font-size:.9rem}
+.hero{padding:clamp(2.25rem,7vw,5rem) 0 3.5rem;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.75fr);align-items:center;gap:clamp(2rem,7vw,6rem)}
+.eyebrow{margin:0;color:var(--muted);font-size:.9rem;font-weight:650;text-transform:none}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(3.6rem,10vw,7rem);line-height:1;letter-spacing:-.065em;margin:.65rem 0 1.1rem}
+.lead{font-size:clamp(1.1rem,2.4vw,1.35rem);line-height:1.55;max-width:32rem}
+.meta{margin-top:1rem;display:flex;flex-wrap:wrap;column-gap:.6rem;row-gap:.15rem;color:var(--muted);font-size:.9rem}
+.meta span+span::before{content:"·";margin-inline-end:.6rem}
+figure{margin:0;max-width:16rem;justify-self:center;width:100%}
+figure img{display:block;width:100%;height:auto;border-radius:.85rem}
+figcaption{padding:.65rem 0 0;color:var(--muted);font-size:.875rem;text-align:center}
+section{padding:2.25rem 0}
+h2{font-size:clamp(1.65rem,4vw,2.35rem);line-height:1.15;margin-bottom:1.25rem;letter-spacing:-.04em}
+h3{font-size:1.0625rem}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.card{background:var(--panel);border-radius:.75rem;padding:1.15rem}
+.card p,.body-copy{color:var(--muted);margin-top:.4rem}
+.body-copy{max-width:41rem}
+.action{display:inline-block;margin-top:1.4rem;background:#242a33;color:#fff;padding:.6rem 1rem;border-radius:.55rem;text-decoration:none;font-weight:650}
+.action:hover{background:#3b4653}
+footer{color:var(--muted);padding:1.5rem 0 2rem;font-size:.9rem}
+@media(max-width:42rem){.hero,.cards{grid-template-columns:1fr}.hero{padding-bottom:1.75rem}.hero figure{justify-self:start;max-width:15rem}section{padding:1.65rem 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
