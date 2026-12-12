@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Physo: портфоліо-кейс Telegram Mini App з інвентарем і панеллю керування.">
+<title>Physo • Telegram Mini App</title>
+<style>
+:root{color-scheme:dark;--bg:#13131a;--panel:#1d1d27;--border:#353544;--text:#f5f4fa;--muted:#bab8c9;--accent:#ffd46a}*{box-sizing:border-box}
+html{scroll-behavior:smooth}body{margin:0;font:1rem/1.6 system-ui,sans-serif;background:var(--bg);color:var(--text)}a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.wrap{width:min(66rem,calc(100% - 2rem));margin:auto}header{border-bottom:1px solid var(--border)}nav{min-height:4rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem}nav a{text-decoration:none}nav>a{font-weight:800;color:var(--text)}nav div{display:flex;gap:1rem}
+.hero{padding:clamp(3rem,7vw,7rem) 0 3rem;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(16rem,.75fr);align-items:center;gap:clamp(2rem,6vw,6rem)}.eyebrow{margin:0;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(4.2rem,12vw,9rem);line-height:.95;letter-spacing:-.085em;margin:.8rem 0 1.25rem}
+.lead{font-size:clamp(1.15rem,3vw,1.55rem);line-height:1.45;max-width:32rem}
+.meta{margin-top:1.7rem;display:flex;flex-wrap:wrap;gap:.5rem}.meta span{padding:.35rem .75rem;border:1px solid var(--border);border-radius:999px;color:var(--muted)}
+figure{margin:0;border:1px solid var(--border);border-radius:1.5rem;overflow:hidden;background:var(--panel)}figure img{display:block;width:100%;height:auto}figcaption{padding:.65rem 1rem;color:var(--muted);font-size:.9rem}
+section{padding:3rem 0;border-top:1px solid var(--border)}h2{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.15;margin-bottom:1.25rem;letter-spacing:-.035em}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.card{border:1px solid var(--border);background:var(--panel);border-radius:1rem;padding:1.15rem}.card p,.body-copy{color:var(--muted);margin-top:.45rem}.body-copy{max-width:40rem}.action{display:inline-block;margin-top:1.3rem;background:var(--accent);color:#292013;padding:.65rem 1rem;border-radius:.65rem;text-decoration:none;font-weight:750}footer{color:var(--muted);border-top:1px solid var(--border);padding:1.5rem 0}
+@media(max-width:42rem){.hero,.cards{grid-template-columns:1fr}.hero figure{max-width:20rem}section{padding:2rem 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Навігація"><a href="#top">Physo</a><div><a href="#features">Можливості</a><a href="#scope">Про проєкт</a></div></nav></header>
+<main id="top" class="wrap">
+<div class="hero">
+<div><p class="eyebrow">Портфоліо · Telegram Mini App</p><h1>Physo</h1>
+<p class="lead">Зібрав за добу Telegram Mini App з інвентарем і окремою адмінпанеллю, у якій можна змінювати більшість налаштувань без правок коду.</p>
+<div class="meta"><span>Самостійна розробка</span><span>Мобільний інтерфейс</span></div><a class="action" href="#features">Що я зробив</a></div>
+<figure><img src="inventory.webp" alt="Екран інвентарю Physo: картки предметів, сортування та статус предмета"><figcaption>Інвентар · скриншот прототипу</figcaption></figure>
+</div>
+<section id="features"><h2>Що я зробив</h2><div class="cards">
+<article class="card"><h3>Інвентар</h3><p>Картки предметів, сортування за новизною й ціною, статус предмета та лічильник у меню.</p></article>
+<article class="card"><h3>Інтерфейс для Telegram</h3><p>Нижня навігація й перемикання між світлою та темною темами.</p></article>
+<article class="card"><h3>Адмінпанель</h3><p>Окремий інтерфейс для керування налаштуваннями застосунку без редагування коду.</p></article>
+</div></section>
+<section id="scope"><h2>Про проєкт</h2><p class="body-copy">Physo залишився прототипом і став кейсом для мого портфоліо. Тут показано роботу над інтерфейсом і панеллю керування. Це не запущений сервіс.</p></section>
+</main>
+<footer><div class="wrap">Physo · Кейс розробки</div></footer>
+</body></html>
